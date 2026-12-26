@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diar Kelmendi</title>
+<meta name="description" content="Diar Kelmendi, a student from Kosovo who builds websites and robots. Aspiring F1 and rocket aerodynamicist and data engineer.">
+<meta name="theme-color" content="#000000">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Diar Kelmendi">
+<meta property="og:title" content="Diar Kelmendi">
+<meta property="og:description" content="Diar Kelmendi, a student from Kosovo who builds websites and robots. Aspiring F1 and rocket aerodynamicist and data engineer.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://diarkelmendi.netlify.app/">
+<link rel="alternate" hreflang="en" href="https://diarkelmendi.netlify.app/">
+<link rel="alternate" hreflang="sq" href="https://diarkelmendi.netlify.app/sq/">
+<meta property="og:url" content="https://diarkelmendi.netlify.app/">
+<meta property="og:image" content="https://diarkelmendi.netlify.app/images/share-car.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A line drawing of a Formula 1 car in moving air, under the words: Aspiring F1 and rocket aerodynamicist and data engineer.">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/home.css">
+<script src="js/home.js" defer></script>
+<script src="js/wing.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/photos.js" defer></script>
+<script src="js/reveal.js" defer></script>
+</head>
+<body class="home">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="site-name" href="index.html"><img src="images/profile.webp" width="160" height="160" alt="">Diar Kelmendi</a>
+  <nav class="menu" aria-label="Pages">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="results.html">Results</a>
+    <a href="projects.html">Projects</a>
+    <a href="goals.html">Goals</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a class="lang-switch" href="sq/index.html" lang="sq" hreflang="sq">Shqip</a>
+</header>
+
+<main id="main" class="page" tabindex="-1">
+<div id="tunnel" class="wind-tunnel">
+  <canvas id="wind" role="img" aria-label="A wind tunnel with a Formula 1 car. Move the pointer to disturb the air, or drag the car."></canvas>
+  <div id="car-grip" class="car-grip" aria-hidden="true"></div>
+  <div id="tunnel-copy" class="tunnel-copy">
+    <h1>
+      <span><b>Aspiring F1 and rocket</b></span>
+      <span><b>aerodynamicist</b></span>
+      <span><b>and data engineer</b></span>
+    </h1>
+    <p>I'm Diar, a student from Kosovo. I build websites and robots, and one day I want to work in Formula 1.</p>
+  </div>
+  <div class="tunnel-space"></div>
+  <div id="drag-me" class="drag-me" aria-hidden="true">Drag me</div>
+  <div id="tunnel-controls" class="tunnel-controls">
+    <label class="wind">Wind <input id="wind-speed" type="range" min="30" max="200" value="100" autocomplete="off"></label>
+  </div>
+</div>
+
+<section class="software">
+  <div>
+    <h2>I write the software too</h2>
+    <p>I'm certified in front end, Bootstrap, back end, React Native, WordPress and PHP, from Shkolla Digjitale, and I did Praktik Fullstack with Shkolla Digjitale and Digilab. I've built an F1 strategy dashboard, a fitness app and an online shop.</p>
+  </div>
+  <div id="term" class="term">
+    <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div id="term-text" class="term-text">
+      <p class="cmd">$ diar --certificates</p>
+      <p class="ok">✓ Front end, advanced <span class="keep">(HTML, CSS, JavaScript)</span></p>
+      <p class="ok">✓ Bootstrap</p>
+      <p class="ok">✓ Back end</p>
+      <p class="ok">✓ React Native</p>
+      <p class="ok">✓ WordPress</p>
+      <p class="ok">✓ PHP</p>
+      <p class="from">Shkolla Digjitale</p>
+      <p class="ok">✓ Praktik Fullstack</p>
+      <p class="from">Shkolla Digjitale / Digilab</p>
+      <p class="cmd">$ diar --built</p>
+      <p class="built"><span>Stintwise</span> <span>F1 strategy dashboard</span> <span>(Node, Express)</span></p>
+      <p class="built"><span>FitTrack</span> <span>fitness web app</span> <span>(PHP, MySQL)</span></p>
+      <p class="built"><span>ShopZone</span> <span>online shop, school project</span></p>
+      <p class="rest" aria-hidden="true"><span id="cursor" class="cursor"></span></p>
+    </div>
+  </div>
+</section>
+
+<section id="road" class="road">
+ <div id="road-pin" class="road-pin">
+  <h2 id="road-title">The road so far</h2>
+  <div id="road-track" class="road-track" tabindex="0" role="region" aria-labelledby="road-title">
+    <ol>
+      <li><strong>2017</strong><h3>English, 1st in Peja</h3><p>Then top 10 in the grand final.</p></li>
+      <li><strong>2023</strong><h3>2nd in JavaScript</h3><p>Code Fest, Shkolla Digjitale Prizren.</p><img src="images/photos/codefest-stage-small.webp" width="800" height="450" alt="Me and fifteen other people on a stage with medals and certificates, in front of a big screen that says Shkolla Digjitale" draggable="false"></li>
+      <li><strong>2024</strong><h3>Top 4</h3><p>Kosova Makers League.</p><img src="images/photos/kml-group-small.webp" width="800" height="600" alt="Ten people in a row in front of a red KML Open 2024-25 screen, four of them in red shirts with certificates, some holding basketballs" draggable="false"></li>
+      <li><strong>2025</strong><h3>Istanbul</h3><p>Bosphorus Regional with Kosova Robotics 9265.</p><img src="images/photos/frc-team-small.webp" width="800" height="600" alt="Nine people in a row with their hands crossed into an eagle sign, most in blue and black team shirts, with the robot in front" draggable="false"></li>
+      <li><strong>2025</strong><h3>Gold in Barcelona</h3><p>International STEM Olympiad: gold in science, bronze in mathematics.</p></li>
+      <li><strong>2025</strong><h3>Gold in New York</h3><p>NEO Science Olympiad: gold in mathematics, bronze in science.</p><img src="images/photos/medals-flag-small.webp" width="640" height="800" alt="Me holding the flag of Kosovo, with medals around my neck, in front of a lit NEO Science Olympiad banner" draggable="false"></li>
+      <li><strong>2026</strong><h3>A car that drives itself</h3><p>MEB Robot Competition, Antalya.</p><img src="images/photos/meb-entrance-with-friend-small.webp" width="639" height="800" alt="Me and my teammate posing in front of the blue MEB Robot Competition entrance" draggable="false"></li>
+      <li class="next"><strong>2027</strong><h3>Rockets and an RC plane</h3><p>And a STEM Racing team.</p></li>
+      <li class="next"><strong>MIT</strong><h3>The big one</h3><p>Then Formula 1.</p></li>
+    </ol>
+  </div>
+ </div>
+</section>
+
+<section class="downforce">
+  <h2>What's downforce?</h2>
+
+  <div id="stage" class="stage">
+    <svg viewBox="0 0 1280 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Air flowing around a two-part Formula 1 style wing">
+      <g class="air-still">
+        <path id="air-base" class="air-base"></path>
+        <path id="air-quick" class="air-quick"></path>
+        <path id="air-fast" class="air-fast"></path>
+        <path id="wing-main"></path>
+        <path id="wing-flap"></path>
+      </g>
+    </svg>
+    <canvas id="air" aria-hidden="true"></canvas>
+    <svg viewBox="0 0 1280 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path id="drs-mount"></path>
+      <path id="drs-bracket"></path>
+      <path id="drs-rod" class="drs-rod"></path>
+      <path id="drs-pod" class="drs-pod"></path>
+      <circle id="drs-joint" class="drs-pin" r="4"></circle>
+      <circle id="drs-pivot" class="drs-pin" r="5"></circle>
+      <g id="air-warning" class="air-warning">
+        <path id="air-arrow" class="air-arrow"></path>
+        <text id="air-tag-1" class="air-tag">Too much camber</text>
+        <text id="air-tag-2" class="air-tag air-tag-small">Lower the wing a bit</text>
+      </g>
+    </svg>
+  </div>
+  <div class="controls">
+    <div class="slider">
+      <div class="control-head"><label for="angle">Tilt the wing</label><span id="angle-text">12 degrees</span></div>
+      <input id="angle" type="range" min="0" max="24" step="1" value="12" aria-valuetext="12 degrees" autocomplete="off">
+    </div>
+    <div class="force">
+      <div class="control-head"><span>Downforce</span><span id="force-text">92%</span></div>
+      <div class="bar"><div id="force-bar" class="bar-fill"></div></div>
+    </div>
+    <div class="buttons">
+      <button type="button" id="air-toggle" class="button">Pause the air</button>
+      <button type="button" id="drs-toggle" class="button">Enable DRS</button>
+    </div>
+  </div>
+  <p class="small">Simplified model.</p>
+  <p id="air-message" class="message" role="status"></p>
+
+  <div class="wrap downforce-text">
+    <p>It's the air pushing a car down onto the track. An F1 wing works like a plane's wing turned upside down, so it presses down instead of lifting. That gives the tyres more grip, and the car can take corners faster.</p>
+    <p>Tilt the wing above to make more of it. You also get more drag, which slows the car on straights. Tilt too far and the air can't follow the underside of the wing. It breaks away, and the downforce drops.</p>
+    <p>DRS opens a flap to cut drag on straights. F1 used it until 2025. Since 2026 the cars have active wings that switch between a straight mode and a corner mode.</p>
+  </div>
+</section>
+
+<section class="band band-light">
+  <div class="wrap">
+    <div class="two">
+      <h2>It started with two Mercedes F1 cars</h2>
+      <div>
+        <p>There are photos of me as a little kid watching F1. The cars I loved were the W07 and the W11. Lewis Hamilton kept winning in them, and I couldn't work out how a car could be that fast.</p>
+        <p>So I started digging into the data, the parts and the teams. Turns out a good driver isn't enough to be quick in the corners. The balance and the setup have to work with him. I kept asking why, and the answer kept coming back to the air.</p>
+        <p>I loved planes and rockets too. When I found aerodynamics, it all turned out to be the same thing.</p>
+      </div>
+    </div>
+    <div class="car-photos">
+      <figure>
+        <a class="photo-link" href="images/photos/w07.webp" data-gallery="mercedes" data-size="1600x571"><img src="images/photos/w07-small.webp" srcset="images/photos/w07-small.webp 800w, images/photos/w07.webp 1600w" sizes="(min-width: 1200px) 562px, (min-width: 861px) calc(50vw - 38px), calc(100vw - 48px)" width="800" height="286" alt="Side view of the silver, black and turquoise Mercedes W07 driving past a white wall on a race track" loading="lazy"></a>
+        <figcaption>The W07, testing in Barcelona, 2016</figcaption>
+      </figure>
+      <figure>
+        <a class="photo-link" href="images/photos/w11.webp" data-gallery="mercedes" data-size="1600x571"><img src="images/photos/w11-small.webp" srcset="images/photos/w11-small.webp 800w, images/photos/w11.webp 1600w" sizes="(min-width: 1200px) 562px, (min-width: 861px) calc(50vw - 38px), calc(100vw - 48px)" width="800" height="286" alt="The silver and black Mercedes W11 with number 44 at speed on a race track, with a strip of grass and gravel behind it" loading="lazy"></a>
+        <figcaption>The W11, testing in Barcelona, 2020</figcaption>
+      </figure>
+    </div>
+    <p class="photo-credit">Photos: <a href="https://commons.wikimedia.org/wiki/File:Hamilton_Testing_Barcelona_2016.jpg" target="_blank" rel="noopener noreferrer" aria-label="Michael Potts, W07 photo on Wikimedia Commons (opens in a new tab)">Michael Potts</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer" aria-label="CC BY-SA 2.0 licence (opens in a new tab)">CC BY-SA 2.0</a>) and <a href="https://commons.wikimedia.org/wiki/File:Lewis_Hamilton-Mercedes_W11_%284%29.jpg" target="_blank" rel="noopener noreferrer" aria-label="Alberto-g-rovi, W11 photo on Wikimedia Commons (opens in a new tab)">Alberto-g-rovi</a> (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer" aria-label="CC BY 3.0 licence (opens in a new tab)">CC BY 3.0</a>), via Wikimedia Commons, cropped and resized.</p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <h2>Box, box. My inbox is open.</h2>
+  <p>Got a question, a project idea or an internship? Send it over.</p>
+  <div class="links">
+    <a href="mailto:diar.kelmendi@kosova.maarifschools.org">diar.kelmendi<wbr>@kosova.maarifschools.org</a>
+    <a href="https://github.com/diar-kelmendi" target="_blank" rel="noopener noreferrer" aria-label="github.com/diar-kelmendi (opens in a new tab)">github.com/diar-kelmendi</a>
+  </div>
+  <p class="small-print">© 2026 Diar Kelmendi. No cookies, no tracking.</p>
+</footer>
+</body>
+</html>

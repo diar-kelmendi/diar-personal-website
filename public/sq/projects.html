@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projektet | Diar Kelmendi</title>
+<meta name="description" content="Një tunel ere i printuar në 3D për modele makinash, paneli Stintwise për strategji F1, ueb-faqe, dhe raketat e aeroplani RC që vijnë më pas.">
+<meta name="theme-color" content="#000000">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Diar Kelmendi">
+<meta property="og:title" content="Projektet | Diar Kelmendi">
+<meta property="og:description" content="Një tunel ere i printuar në 3D për modele makinash, paneli Stintwise për strategji F1, ueb-faqe, dhe raketat e aeroplani RC që vijnë më pas.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://diarkelmendi.netlify.app/sq/projects.html">
+<link rel="alternate" hreflang="en" href="https://diarkelmendi.netlify.app/projects.html">
+<link rel="alternate" hreflang="sq" href="https://diarkelmendi.netlify.app/sq/projects.html">
+<meta property="og:url" content="https://diarkelmendi.netlify.app/sq/projects.html">
+<meta property="og:image" content="https://diarkelmendi.netlify.app/images/share-car.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vizatim me vija i një makine të Formula 1 në ajër që lëviz, nën fjalët në anglisht: Aerodinamicist i ardhshëm për F1 dhe raketa, dhe inxhinier të dhënave.">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/pages.css">
+<script src="../js/wing.js" defer></script>
+<script src="../js/main.js" defer></script>
+<script src="../js/photos.js" defer></script>
+<script src="../js/reveal.js" defer></script>
+</head>
+<body class="dark-top">
+<a class="skip-link" href="#main">Kalo te përmbajtja</a>
+
+<header class="site-header">
+  <a class="site-name" href="index.html"><img src="../images/profile.webp" width="160" height="160" alt="">Diar Kelmendi</a>
+  <nav class="menu" aria-label="Faqet">
+    <a href="index.html">Ballina</a>
+    <a href="achievements.html">Sukseset</a>
+    <a href="results.html">Rezultatet</a>
+    <a href="projects.html" aria-current="page">Projektet</a>
+    <a href="goals.html">Synimet</a>
+    <a href="contact.html">Kontakti</a>
+  </nav>
+  <a class="lang-switch" href="../projects.html" lang="en" hreflang="en">English</a>
+</header>
+
+<main id="main" class="page" tabindex="-1">
+<div class="page-top">
+  <h1>
+    <span><b>Tuneli i</b></span>
+    <span><b>erës</b></span>
+  </h1>
+  <p>Filloi si dizajn i dikujt tjetër: i vogël, i sheshtë, me një ventilator 80 mm. E ripunova për të testuar modele makinash. Po printohet ende, prandaj nuk ka rezultate.</p>
+</div>
+
+<section class="band band-teal">
+  <div class="wrap">
+    <div class="tunnel">
+      <div class="tunnel-drawing">
+        <svg viewBox="0 0 1200 250" aria-hidden="true">
+          <path class="duct" d="M10 20 H240 C330 20 350 78 440 78 H720 L1040 40 H1190 V210 H1040 L720 172 H440 C350 172 330 230 240 230 H10 Z"></path>
+          <path class="mesh" d="M120 20V230M136 20V230M152 20V230M168 20V230M184 20V230M120 50H184M120 80H184M120 110H184M120 140H184M120 170H184M120 200H184"></path>
+          <!-- The three mist pipes. -->
+          <path fill="#c9ad93" d="M10 85H340V95H10ZM10 120H340V130H10ZM10 155H340V165H10Z"></path>
+          <!-- The same car as on the Home page. -->
+          <g transform="translate(448.2 100.9) scale(0.27)">
+            <image href="../images/car-body.webp" x="40" y="59" width="896" height="186"></image>
+            <image href="../images/car-wheel.webp" x="203" y="145.5" width="118" height="118"></image>
+            <image href="../images/car-wheel.webp" x="775" y="145.5" width="118" height="118"></image>
+          </g>
+          <path class="metal" d="M1096 38H1108V212H1096ZM1100 113H1136V137H1100Z"></path>
+        </svg>
+        <canvas id="tunnel-air" aria-hidden="true"></canvas>
+      </div>
+      <div class="slider">
+        <div class="control-head"><label for="fan">Shpejtësia e ventilatorit</label><span id="fan-text">40%</span></div>
+        <input id="fan" type="range" min="0" max="100" step="5" value="40" aria-valuetext="40%" autocomplete="off">
+      </div>
+    </div>
+    <ol class="parts">
+      <li>
+        <h2 class="subtitle">Shpërndarës më i gjatë i mjegullës</h2>
+        <p>Që vijat e mjegullës të jenë më të drejta kur arrijnë te makina.</p>
+      </li>
+      <li>
+        <h2 class="subtitle">Gjashtëkëndësha dhe rrjetë</h2>
+        <p>Një strukturë si hoje blete dhe një rrjetë e imët për ta drejtuar ajrin.</p>
+      </li>
+      <li>
+        <h2 class="subtitle">Këndi i ngushtimit</h2>
+        <p>I zgjedhur që ajri të shpejtohet dhe të mbetet i ngjitur pas mureve.</p>
+      </li>
+      <li>
+        <h2 class="subtitle">Dhoma e testimit</h2>
+        <p>E përmasuar për modele makinash 1:43, dhe deri në 1:32.</p>
+      </li>
+      <li>
+        <h2 class="subtitle">Ventilator më i madh</h2>
+        <p>120 mm në vend të 80 mm, me tunelin të zmadhuar që të përshtatet.</p>
+      </li>
+    </ol>
+    <div class="renders">
+      <figure>
+        <a class="photo-link" href="../images/tunnel-assembled.webp" data-gallery="renders"><img class="render" src="../images/tunnel-assembled.webp" width="1600" height="900" alt="Pamje 3D e tunelit të montuar, me gjeneruesin e mjegullës në hyrje, hojet, një pjesë që ngushtohet, dhomën e testimit dhe daljen që zgjerohet" loading="lazy"></a>
+        <figcaption>Versioni im 1.5x, i montuar (pamje 3D)</figcaption>
+      </figure>
+      <figure>
+        <a class="photo-link" href="../images/tunnel-files.webp" data-gallery="renders"><img class="render" src="../images/tunnel-files.webp" width="1600" height="900" alt="Pamje 3D e pjesëve të tunelit të vendosura veçmas: gjeneruesi i mjegullës dhe grykat, hojet, kornizat me rrjetë, seksionet e tunelit dhe pjesët e bazës" loading="lazy"></a>
+        <figcaption>Të gjitha pjesët e printuara të tij, me gjeneruesin e mjegullës (pamje 3D)</figcaption>
+      </figure>
+    </div>
+    <div class="two controller">
+      <h2>Kontrolluesi i ventilatorit tashmë punon</h2>
+      <div>
+        <p>Një Arduino Uno e cakton shpejtësinë e ventilatorit, dhe unë e kontrolloj nga një aplikacion në kompjuterin tim që i paraqet në grafik dhe i regjistron RPM-të.</p>
+        <p>Dua ta lë të punojë ngadalë me qëllim. Ajri më i ngadaltë do të thotë numër Reynolds më i ulët, dhe kështu arrihet më lehtë rrjedhja e qetë, laminare.</p>
+        <p><strong>Çfarë vjen më pas:</strong> të përfundoj printimin, ta montoj, pastaj të shtoj mjegull që të shoh si lëviz ajri.</p>
+        <div class="photo-pair">
+          <div class="carousel carousel-upright" role="group" aria-label="Fotografi të pjesëve të tunelit të erës">
+            <ul class="slides">
+              <li>
+                <figure>
+                  <a class="photo-link" href="../images/photos/tunnel-printed-parts.webp" data-gallery="tunnel" data-size="1200x1600"><img src="../images/photos/tunnel-printed-parts-small.webp" width="600" height="800" alt="Dy seksione të zeza tuneli të printuara në 3D dhe një kornizë drejtkëndëshe mbi një tavolinë të bardhë" loading="lazy"></a>
+                  <figcaption>Pjesë të printuara të tunelit të erës</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <a class="photo-link" href="../images/photos/tunnel-model-car.webp" data-gallery="tunnel" data-size="1200x1600"><img src="../images/photos/tunnel-model-car-small.webp" width="600" height="800" alt="Një model i vogël makine Formula 1 brenda një seksioni të hapur të zi tuneli mbi një tavolinë të bardhë" loading="lazy"></a>
+                  <figcaption>Një model F1 brenda një seksioni të printuar</figcaption>
+                </figure>
+              </li>
+            </ul>
+          </div>
+          <div class="carousel carousel-upright" role="group" aria-label="Fotografi të kontrolluesit të ventilatorit">
+            <ul class="slides">
+              <li>
+                <figure>
+                  <a class="photo-link" href="../images/photos/fan-running.webp" data-gallery="controller" data-size="464x800"><img src="../images/photos/fan-running-small.webp" width="464" height="800" alt="Një laptop që shfaq aplikacionin RPM, pas një Arduino dhe një pllake elektronike të gjelbër të lidhura me tela me ngjyra, me drita të kuqe të ndezura" loading="lazy"></a>
+                  <figcaption>Kontrolluesi duke punuar me aplikacionin tim</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <a class="photo-link" href="../images/photos/fan-app.webp" data-gallery="controller" data-size="464x620"><img src="../images/photos/fan-app-small.webp" width="464" height="620" alt="Ekrani i një laptopi me dritaren e aplikacionit ku shkruan 3060 RPM mbi një grafik në rritje, me një makinë Formula 1 në sfond" loading="lazy"></a>
+                  <figcaption>Aplikacioni im duke treguar 3060 RPM</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <a class="photo-link" href="../images/photos/fan-arduino.webp" data-gallery="controller" data-size="464x620"><img src="../images/photos/fan-arduino-small.webp" width="464" height="620" alt="Një dorë duke futur një tel të zi në një Arduino Uno, që ka të lidhur një kabllo USB dhe një ekran të vogël poshtë" loading="lazy"></a>
+                  <figcaption>Duke lidhur telat në Arduino Uno</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <a class="photo-link" href="../images/photos/fan-connector.webp" data-gallery="controller" data-size="900x1125"><img src="../images/photos/fan-connector-small.webp" width="640" height="800" alt="Gishta duke mbajtur një spinë të zezë me 4 kunja me tela të zi, të verdhë, blu dhe të gjelbër, para Arduinos së ndriçuar" loading="lazy"></a>
+                  <figcaption>Spina me 4 kunja e ventilatorit me telat e saj</figcaption>
+                </figure>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <a class="photo-link phone-version" href="../images/stintwise.webp" data-gallery="screenshots" data-caption="Stintwise">
+    <picture>
+      <source media="(max-width: 650px)" srcset="../images/stintwise-phone.webp" width="563" height="1218">
+      <img class="screenshot screenshot-wide" src="../images/stintwise.webp" width="1280" height="720" alt="Stintwise me tabelën e kohëve dhe hartën e pistës me makinat në Yas Marina" loading="lazy">
+    </picture>
+  </a>
+  <div class="two">
+    <h2>Stintwise</h2>
+    <div>
+      <p>Një panel që e përdor në kompjuterin tim. I riluan garat, vlerëson konsumin e gomave, simulon se kur të ndalet në boks dhe ka një inxhinier gare me IA.</p>
+      <p>E kontrolloj me 44 gara të kaluara, dhe një ndryshim në simulator mbetet vetëm nëse e kalon testin. Thirrja ime "box now" nuk e kaloi testin, prandaj e hoqa.</p>
+      <p>E ndërtuar me Node, Express dhe JavaScript të thjeshtë. Të dhënat nga OpenF1. Jozyrtare dhe pa lidhje me Formula 1.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap grid small-projects">
+  <section>
+    <figure>
+      <a class="photo-link" href="../images/fittrack.webp" data-gallery="screenshots" data-caption="FitTrack"><img class="screenshot" src="../images/fittrack.webp" width="1600" height="1200" alt="Faqja kryesore e FitTrack në monitor dhe telefon, me titullin Train smarter" loading="lazy"></a>
+    </figure>
+    <h2 class="subtitle">FitTrack</h2>
+    <p>Një ueb-aplikacion për fitnes me llogari, pjesë për administratorin dhe një trajner me IA. PHP dhe MySQL.</p>
+    <a href="https://github.com/diar-kelmendi/fit-track" target="_blank" rel="noopener noreferrer" aria-label="FitTrack në GitHub (hapet në skedë të re)">FitTrack në GitHub</a>
+  </section>
+  <section>
+    <figure>
+      <a class="photo-link" href="../images/shopzone.webp" data-gallery="screenshots" data-caption="ShopZone"><img class="screenshot" src="../images/shopzone.webp" width="1600" height="1200" alt="Faqja kryesore e ShopZone në monitor dhe telefon, me njoftimin se është projekt shkollor dhe një baner për laptopë gaming" loading="lazy"></a>
+    </figure>
+    <h2 class="subtitle">ShopZone</h2>
+    <p>Një dyqan online i bërë si projekt shkollor, vetëm me pagesa demo.</p>
+    <a href="https://github.com/diar-kelmendi/shopzone" target="_blank" rel="noopener noreferrer" aria-label="ShopZone në GitHub (hapet në skedë të re)">ShopZone në GitHub</a>
+  </section>
+  <section>
+    <figure>
+      <a class="photo-link" href="../images/f1-site.webp" data-gallery="screenshots" data-caption="Faqja ime e parë për F1, projekt jozyrtar i një tifozi"><img class="screenshot" src="../images/f1-site.webp" width="1600" height="1200" alt="Faqja ime e parë për F1 në monitor dhe telefon, me titullin Formula One dhe numrin e garave, ekipeve dhe shoferëve" loading="lazy"></a>
+      <figcaption>Projekt jozyrtar tifozi</figcaption>
+    </figure>
+    <h2 class="subtitle">Faqja ime e parë për F1</h2>
+    <p>Shoferët, ekipet, kalendari, renditja dhe rregulloret.</p>
+    <a href="https://github.com/diar-kelmendi/f1info" target="_blank" rel="noopener noreferrer" aria-label="Faqja ime e parë për F1 në GitHub (hapet në skedë të re)">Faqja ime e parë për F1 në GitHub</a>
+  </section>
+</div>
+
+<section class="wrap two">
+  <h2>E para në radhë: një simulator F1</h2>
+  <p>Dua ta vendos krahun tim në një simulator piste dhe të ndërtoj me të rregullime makine. Pastaj dua të mësoj si e nget makinën secili shofer dhe të bëj një rregullim vetëm për të.</p>
+</section>
+
+<section class="band band-light">
+  <div class="wrap">
+    <h2>Më pas, 2027 deri në 2028</h2>
+    <ol class="timeline">
+      <li>
+        <h3>Një raketë</h3>
+        <p>E para: ta bëj të fluturojë.</p>
+      </li>
+      <li>
+        <h3>Një raketë e kontrolluar</h3>
+        <p>Pastaj një që mund ta kontrolloj gjatë fluturimit.</p>
+      </li>
+      <li>
+        <h3>Një aeroplan RC</h3>
+        <p>I dizajnuar nga zeroja.</p>
+      </li>
+      <li>
+        <h3>Një ekip STEM Racing</h3>
+        <p>Do të doja të formoj një grup për garën që mbështetet nga F1.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <h2>Box, box. Kutia ime postare është e hapur.</h2>
+  <p>Keni një pyetje, një ide për projekt apo një praktikë? Ma dërgoni.</p>
+  <div class="links">
+    <a href="mailto:diar.kelmendi@kosova.maarifschools.org">diar.kelmendi<wbr>@kosova.maarifschools.org</a>
+    <a href="https://github.com/diar-kelmendi" target="_blank" rel="noopener noreferrer" aria-label="github.com/diar-kelmendi (hapet në skedë të re)">github.com/diar-kelmendi</a>
+  </div>
+  <p class="small-print">© 2026 Diar Kelmendi. Pa cookies, pa gjurmim.</p>
+</footer>
+</body>
+</html>

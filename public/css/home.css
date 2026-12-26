@@ -1,0 +1,463 @@
+/* Home only: wind tunnel, terminal, timeline and the downforce section. */
+
+.home {
+  --edge: max(24px, calc((100% - 1152px) / 2)); /* lines up with .wrap and the header */
+  /* Keeps the lines of air away from small text. */
+  --halo: 0 0 4px var(--black), 0 0 4px var(--black), 0 0 6px var(--black), 0 0 6px var(--black), 0 0 9px var(--black), 0 0 12px var(--black);
+  background: var(--black);
+}
+
+.home .downforce { background: var(--pale-blue); }
+.home .band { margin-top: 0; }
+
+.home main h1,
+.home main h2 {
+  font-weight: 800;
+  font-stretch: 125%;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+}
+
+.home main h2 { font-size: clamp(30px, 4.6vw, 60px); }
+
+/* The header lies on the wind tunnel, so its colors are turned around. */
+.home .site-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 1;
+  color: var(--pale-blue);
+  pointer-events: none; /* the air around the menu can still be touched */
+}
+
+.home .site-name { text-shadow: var(--halo); }
+
+.home .menu {
+  border-radius: 30px;
+  background: var(--black);
+  pointer-events: auto;
+}
+
+.home .menu a[aria-current="page"] {
+  background: var(--pale-blue);
+  color: var(--black);
+}
+
+.home .menu a:focus-visible {
+  outline-color: var(--beige);
+  outline-offset: -4px;
+}
+
+.home .skip-link {
+  z-index: 2;
+  background: var(--pale-blue);
+  color: var(--black);
+}
+
+/* Wind tunnel */
+
+.wind-tunnel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: clamp(96px, 13vh, 140px) var(--edge) 14px;
+  overflow: hidden;
+  background: var(--black);
+  color: var(--pale-blue);
+}
+
+/* A finger moving up or down scrolls the page. Moving sideways reaches the car. */
+.wind-tunnel canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: auto;
+  touch-action: pan-y pinch-zoom;
+  cursor: crosshair;
+}
+
+/* Lies over the car. A finger that starts here lifts the car and does not scroll. */
+.car-grip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.car-grip.is-grabbing { cursor: grabbing; }
+
+.tunnel-copy {
+  position: relative;
+  pointer-events: none;
+}
+
+/* The second value keeps the headline off the car in low windows. */
+.home .wind-tunnel h1 {
+  max-width: none;
+  margin: 0;
+  font-size: clamp(31px, min(5.4vw, calc((100vh - 440px) / 3.2)), 84px);
+  text-shadow: 0 0 30px var(--black), 0 0 12px var(--black);
+  text-wrap: wrap;
+}
+
+.wind-tunnel h1 > span {
+  display: block;
+  margin-bottom: -0.14em;
+  padding-bottom: 0.2em;
+  overflow: hidden;
+}
+
+.wind-tunnel h1 b {
+  display: block;
+  font-weight: inherit;
+  animation: line-up 0.9s 0.25s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.wind-tunnel h1 span:nth-child(2) b { animation-delay: 0.37s; }
+.wind-tunnel h1 span:nth-child(3) b { animation-delay: 0.49s; }
+
+@keyframes line-up {
+  from { transform: translateY(125%); }
+}
+
+.tunnel-copy p {
+  max-width: 34em;
+  margin: 18px 0 0;
+  text-shadow: var(--halo);
+}
+
+/* Keeps room for the car and its label between the text and the slider. */
+.tunnel-space {
+  flex: 1 0 calc(min(18vw, 180px) + 30px);
+}
+
+.drag-me {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 7px 16px;
+  border-radius: 99px;
+  background: var(--beige);
+  color: var(--black);
+  font-weight: 800;
+  white-space: nowrap;
+  pointer-events: none;
+  animation: bob 1.4s ease-in-out infinite;
+  transition: opacity 0.4s;
+}
+
+/* Hidden until the script has put it on the car, and once the car has been moved. */
+.drag-me:not([style]),
+.drag-me.is-gone { opacity: 0; }
+
+@keyframes bob {
+  50% { translate: 0 -9px; }
+}
+
+.tunnel-controls {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 16px;
+  color: var(--gray);
+  text-shadow: 0 0 8px var(--black);
+  pointer-events: none;
+}
+
+.tunnel-controls p { margin: 0; }
+
+.wind {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.wind input[type="range"] {
+  width: 150px;
+  accent-color: var(--beige);
+}
+
+/* The menu is on its own line below the name. */
+@media (max-width: 960px) {
+  .wind-tunnel { padding-top: 144px; }
+}
+
+@media (max-width: 650px) {
+  .wind-tunnel { padding-top: 176px; }
+  /* Small enough that "rocket" and "ardhshëm" stay on the first line. */
+  .home .wind-tunnel h1 { font-size: clamp(19px, 6.1vw, 40px); }
+  :lang(sq) .home .wind-tunnel h1 { font-size: clamp(17px, 5.3vw, 40px); }
+  .tunnel-copy p { margin-top: 12px; line-height: 1.45; }
+  .tunnel-space { flex-basis: calc(22vw + 60px); }
+}
+
+@media (max-width: 350px) {
+  .tunnel-copy p, .tunnel-controls p { font-size: 16px; }
+}
+
+/* I write the software too */
+
+.software {
+  display: grid;
+  gap: 40px;
+  align-items: start;
+  padding: clamp(70px, 11vw, 150px) var(--edge);
+  background: var(--pale-blue);
+}
+
+.software > div > p {
+  max-width: 30em;
+  margin: 0;
+  font-size: 19px;
+}
+
+.term {
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--black);
+  color: var(--pale-blue);
+  box-shadow: 0 40px 80px -30px rgb(0 0 0 / 55%);
+}
+
+@media (min-width: 821px) {
+  .software { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+
+  .term {
+    transform: perspective(1100px) rotateY(var(--turn, -6deg)) rotateX(var(--tip, 3deg));
+    transition: transform 0.25s;
+  }
+}
+
+.term-bar {
+  display: flex;
+  gap: 7px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--taupe);
+}
+
+.term-bar i {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--taupe);
+}
+
+.term-bar i:nth-child(2) { background: var(--beige); }
+.term-bar i:nth-child(3) { background: var(--soft-green); }
+
+.term-text {
+  padding: 18px 20px 24px;
+  font: clamp(13px, 1.35vw, 16px)/1.9 ui-monospace, Consolas, Menlo, monospace;
+}
+
+.term-text p { margin: 0; }
+.term-text .cmd { width: fit-content; color: var(--beige); }
+.term-text .ok { padding-left: 2ch; color: var(--soft-green); text-indent: -2ch; }
+.term-text .from { padding-left: 2ch; color: var(--charcoal); }
+.term-text .keep { display: inline-block; text-indent: 0; }
+
+.term-text .built {
+  display: grid;
+  grid-template-columns: 11ch 22ch 1fr;
+  column-gap: 1ch;
+}
+
+.term-text .built > :last-child:nth-child(2) { grid-column: 2 / -1; }
+
+/* On phones the tools go under the project instead of breaking in the middle. */
+@media (max-width: 600px) {
+  .term-text .built { grid-template-columns: 10ch 1fr; }
+  .term-text .built > :nth-child(3) { grid-column: 2; }
+}
+
+.cursor {
+  display: inline-block;
+  width: 0.6em;
+  height: 1.1em;
+  background: var(--pale-blue);
+  vertical-align: -0.2em;
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* The road so far */
+
+.road {
+  background: var(--black);
+  color: var(--pale-blue);
+}
+
+/* One screen tall, with the photos shrinking to make that work. */
+.road-pin {
+  --photo: clamp(96px, calc(100vh - 430px), 270px);
+  --photo: clamp(96px, calc(100svh - 430px), 270px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 24px 0;
+}
+
+.road h2 {
+  margin: 0;
+  padding: 0 var(--edge);
+}
+
+.road.is-pinned .road-pin {
+  position: sticky;
+  top: 0;
+}
+
+.road.is-pinned .road-track {
+  overflow: hidden;
+  cursor: default;
+}
+
+.road-track {
+  margin-top: clamp(8px, 3vh, 28px);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  cursor: grab;
+  user-select: none;
+}
+
+.road-track::-webkit-scrollbar { display: none; }
+.road-track.is-dragging { cursor: grabbing; }
+
+.road-track:focus-visible {
+  outline: 3px solid var(--beige);
+  outline-offset: -3px;
+}
+
+.road-track ol {
+  display: flex;
+  width: max-content;
+  margin: 0;
+  padding: 22px var(--edge) 4px;
+  list-style: none;
+}
+
+.road-track li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: clamp(230px, 24vw, 330px);
+  padding: 28px 30px 0 0;
+  border-top: 3px solid var(--taupe);
+}
+
+.road-track li::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 0;
+  width: 17px;
+  height: 17px;
+  border: 3px solid var(--pale-blue);
+  border-radius: 50%;
+  background: var(--black);
+}
+
+.road-track strong {
+  display: block;
+  color: var(--beige);
+  font-size: clamp(38px, 4.6vw, 62px);
+  font-weight: 800;
+  font-stretch: 125%;
+  line-height: 1;
+}
+
+.road-track h3 {
+  margin: 14px 0 4px;
+  font-stretch: 100%;
+  line-height: 1.25;
+}
+
+.road-track p {
+  margin: 0;
+  color: var(--gray);
+}
+
+/* The photos start on one line at the bottom of the cards, each shown whole. */
+.road-track img {
+  display: block;
+  flex: none;
+  width: 100%;
+  height: var(--photo);
+  margin-top: auto;
+  padding-top: 14px;
+  object-fit: contain;
+  object-position: left top;
+  -webkit-user-drag: none;
+}
+
+.road-track .next { border-top-style: dashed; }
+.road-track .next strong { color: var(--soft-green); }
+
+/* What's downforce? */
+
+.downforce { padding: clamp(40px, 6vw, 80px) 0 24px; }
+.downforce > h2 { margin: 0; padding: 0 var(--edge); }
+
+.downforce-text {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 16px 40px;
+  padding-top: 8px;
+}
+
+.downforce-text p { margin: 0; }
+
+/* The larger heading needs a wider column. */
+.home .band .two > :first-child { flex-basis: 400px; }
+
+@media (max-width: 460px) {
+  .home .band .two > :first-child { flex-basis: 100%; }
+}
+
+@media print {
+  .wind-tunnel { min-height: 0; }
+  .wind-tunnel canvas, .tunnel-space, .drag-me, .tunnel-controls, .cursor { display: none; }
+  .wind-tunnel h1 b { animation: none; }
+  .road { height: auto !important; }
+  .road-pin { position: static !important; min-height: 0; }
+  .road-track { overflow: visible !important; }
+  .road-track img { height: 120px; }
+  .road-track ol { flex-wrap: wrap; gap: 28px 0; width: auto; }
+  .term { box-shadow: none; }
+
+  /* Black on white on paper, whether or not backgrounds are printed. */
+  .home,
+  .home .menu,
+  .wind-tunnel,
+  .term,
+  .road {
+    background: none !important;
+  }
+
+  .home .site-header *,
+  .wind-tunnel *,
+  .term *,
+  .road * {
+    color: var(--black) !important;
+    text-shadow: none !important;
+  }
+}
+
+/* While the terminal is typing. The text is always there for screen readers and on paper. */
+@media screen {
+  .is-typing p:not(.is-typed, .rest) { opacity: 0; }
+}

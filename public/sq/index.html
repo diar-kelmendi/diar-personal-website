@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diar Kelmendi</title>
+<meta name="description" content="Diar Kelmendi, nxënës nga Kosova që ndërton ueb-faqe e robotë. Aerodinamicist i ardhshëm për F1 dhe raketa, dhe inxhinier të dhënave.">
+<meta name="theme-color" content="#000000">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Diar Kelmendi">
+<meta property="og:title" content="Diar Kelmendi">
+<meta property="og:description" content="Diar Kelmendi, nxënës nga Kosova që ndërton ueb-faqe e robotë. Aerodinamicist i ardhshëm për F1 dhe raketa, dhe inxhinier të dhënave.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://diarkelmendi.netlify.app/sq/">
+<link rel="alternate" hreflang="en" href="https://diarkelmendi.netlify.app/">
+<link rel="alternate" hreflang="sq" href="https://diarkelmendi.netlify.app/sq/">
+<meta property="og:url" content="https://diarkelmendi.netlify.app/sq/">
+<meta property="og:image" content="https://diarkelmendi.netlify.app/images/share-car.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vizatim me vija i një makine të Formula 1 në ajër që lëviz, nën fjalët në anglisht: Aerodinamicist i ardhshëm për F1 dhe raketa, dhe inxhinier të dhënave.">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/home.css">
+<script src="../js/home.js" defer></script>
+<script src="../js/wing.js" defer></script>
+<script src="../js/main.js" defer></script>
+<script src="../js/photos.js" defer></script>
+<script src="../js/reveal.js" defer></script>
+</head>
+<body class="home">
+<a class="skip-link" href="#main">Kalo te përmbajtja</a>
+
+<header class="site-header">
+  <a class="site-name" href="index.html"><img src="../images/profile.webp" width="160" height="160" alt="">Diar Kelmendi</a>
+  <nav class="menu" aria-label="Faqet">
+    <a href="index.html" aria-current="page">Ballina</a>
+    <a href="achievements.html">Sukseset</a>
+    <a href="results.html">Rezultatet</a>
+    <a href="projects.html">Projektet</a>
+    <a href="goals.html">Synimet</a>
+    <a href="contact.html">Kontakti</a>
+  </nav>
+  <a class="lang-switch" href="../index.html" lang="en" hreflang="en">English</a>
+</header>
+
+<main id="main" class="page" tabindex="-1">
+<div id="tunnel" class="wind-tunnel">
+  <canvas id="wind" role="img" aria-label="Një tunel ajri me një makinë të Formula 1. Lëvize kursorin për ta trazuar ajrin, ose tërhiqe makinën."></canvas>
+  <div id="car-grip" class="car-grip" aria-hidden="true"></div>
+  <div id="tunnel-copy" class="tunnel-copy">
+    <h1>
+      <span><b>Aerodinamicist i ardhshëm</b></span>
+      <span><b>për F1 dhe raketa,</b></span>
+      <span><b>dhe inxhinier të dhënave</b></span>
+    </h1>
+    <p>Unë jam Diari, nxënës nga Kosova. Ndërtoj ueb-faqe dhe robotë, dhe një ditë dua të punoj në Formula 1.</p>
+  </div>
+  <div class="tunnel-space"></div>
+  <div id="drag-me" class="drag-me" aria-hidden="true">Më tërhiq</div>
+  <div id="tunnel-controls" class="tunnel-controls">
+    <label class="wind">Era <input id="wind-speed" type="range" min="30" max="200" value="100" autocomplete="off"></label>
+  </div>
+</div>
+
+<section class="software">
+  <div>
+    <h2>Edhe softuerin e shkruaj vetë</h2>
+    <p>Jam i certifikuar në front end, Bootstrap, back end, React Native, WordPress dhe PHP nga Shkolla Digjitale, dhe kam kryer Praktik Fullstack me Shkollën Digjitale dhe Digilab. Kam ndërtuar një panel strategjie për F1, një aplikacion fitnesi dhe një dyqan online.</p>
+  </div>
+  <div id="term" class="term">
+    <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div id="term-text" class="term-text">
+      <p class="cmd">$ diar --certificates</p>
+      <p class="ok">✓ Front end, i avancuar <span class="keep">(HTML, CSS, JavaScript)</span></p>
+      <p class="ok">✓ Bootstrap</p>
+      <p class="ok">✓ Back end</p>
+      <p class="ok">✓ React Native</p>
+      <p class="ok">✓ WordPress</p>
+      <p class="ok">✓ PHP</p>
+      <p class="from">Shkolla Digjitale</p>
+      <p class="ok">✓ Praktik Fullstack</p>
+      <p class="from">Shkolla Digjitale / Digilab</p>
+      <p class="cmd">$ diar --built</p>
+      <p class="built"><span>Stintwise</span> <span>Panel strategjie për&nbsp;F1</span> <span>(Node, Express)</span></p>
+      <p class="built"><span>FitTrack</span> <span>ueb-aplikacion fitnesi</span> <span>(PHP, MySQL)</span></p>
+      <p class="built"><span>ShopZone</span> <span>dyqan online, projekt shkollor</span></p>
+      <p class="rest" aria-hidden="true"><span id="cursor" class="cursor"></span></p>
+    </div>
+  </div>
+</section>
+
+<section id="road" class="road">
+ <div id="road-pin" class="road-pin">
+  <h2 id="road-title">Rruga deri tani</h2>
+  <div id="road-track" class="road-track" tabindex="0" role="region" aria-labelledby="road-title">
+    <ol>
+      <li><strong>2017</strong><h3>Gjuhë angleze, vendi i parë në Pejë</h3><p>Pastaj në 10 më të mirët në finalen e madhe.</p></li>
+      <li><strong>2023</strong><h3>Vendi i dytë në JavaScript</h3><p>Code Fest, Shkolla Digjitale Prizren.</p><img src="../images/photos/codefest-stage-small.webp" width="800" height="450" alt="Unë dhe pesëmbëdhjetë persona të tjerë në skenë me medalje dhe certifikata, para një ekrani të madh ku shkruan Shkolla Digjitale" draggable="false"></li>
+      <li><strong>2024</strong><h3>Top 4</h3><p>Kosova Makers League.</p><img src="../images/photos/kml-group-small.webp" width="800" height="600" alt="Dhjetë persona në rresht para një ekrani të kuq KML Open 2024-25, katër prej tyre me bluza të kuqe dhe certifikata, disa me topa basketbolli" draggable="false"></li>
+      <li><strong>2025</strong><h3>Stamboll</h3><p>Bosphorus Regional me Kosova Robotics 9265.</p><img src="../images/photos/frc-team-small.webp" width="800" height="600" alt="Nëntë persona në rresht me duart e kryqëzuara në formë shqiponje, shumica me bluza ekipi blu dhe të zeza, me robotin përpara" draggable="false"></li>
+      <li><strong>2025</strong><h3>Ari në Barcelonë</h3><p>International STEM Olympiad: ari në shkencë, bronzi në matematikë.</p></li>
+      <li><strong>2025</strong><h3>Ari në Nju Jork</h3><p>NEO Science Olympiad: ari në matematikë, bronzi në shkencë.</p><img src="../images/photos/medals-flag-small.webp" width="640" height="800" alt="Unë duke mbajtur flamurin e Kosovës, me medalje rreth qafës, para një baneri të ndriçuar të NEO Science Olympiad" draggable="false"></li>
+      <li><strong>2026</strong><h3>Një veturë vetëdrejtuese</h3><p>Gara e robotëve MEB, Antalya.</p><img src="../images/photos/meb-entrance-with-friend-small.webp" width="639" height="800" alt="Unë me shokun duke pozuar para hyrjes blu të Garës së Robotëve MEB" draggable="false"></li>
+      <li class="next"><strong>2027</strong><h3>Raketa dhe një aeroplan RC</h3><p>Dhe një ekip STEM Racing.</p></li>
+      <li class="next"><strong>MIT</strong><h3>Synimi i madh</h3><p>Pastaj Formula 1.</p></li>
+    </ol>
+  </div>
+ </div>
+</section>
+
+<section class="downforce">
+  <h2>Çfarë është forca shtypëse (downforce)?</h2>
+
+  <div id="stage" class="stage">
+    <svg viewBox="0 0 1280 440" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ajër që rrjedh rreth një krahu dypjesësh në stilin e Formula 1">
+      <g class="air-still">
+        <path id="air-base" class="air-base"></path>
+        <path id="air-quick" class="air-quick"></path>
+        <path id="air-fast" class="air-fast"></path>
+        <path id="wing-main"></path>
+        <path id="wing-flap"></path>
+      </g>
+    </svg>
+    <canvas id="air" aria-hidden="true"></canvas>
+    <svg viewBox="0 0 1280 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path id="drs-mount"></path>
+      <path id="drs-bracket"></path>
+      <path id="drs-rod" class="drs-rod"></path>
+      <path id="drs-pod" class="drs-pod"></path>
+      <circle id="drs-joint" class="drs-pin" r="4"></circle>
+      <circle id="drs-pivot" class="drs-pin" r="5"></circle>
+      <g id="air-warning" class="air-warning">
+        <path id="air-arrow" class="air-arrow"></path>
+        <text id="air-tag-1" class="air-tag">Lakim i tepërt</text>
+        <text id="air-tag-2" class="air-tag air-tag-small">Ule pak krahun</text>
+      </g>
+    </svg>
+  </div>
+  <div class="controls">
+    <div class="slider">
+      <div class="control-head"><label for="angle">Pjerrësia e krahut</label><span id="angle-text">12 gradë</span></div>
+      <input id="angle" type="range" min="0" max="24" step="1" value="12" aria-valuetext="12 gradë" autocomplete="off">
+    </div>
+    <div class="force">
+      <div class="control-head"><span>Forca shtypëse</span><span id="force-text">92%</span></div>
+      <div class="bar"><div id="force-bar" class="bar-fill"></div></div>
+    </div>
+    <div class="buttons">
+      <button type="button" id="air-toggle" class="button">Ndale ajrin</button>
+      <button type="button" id="drs-toggle" class="button">Hap DRS-në</button>
+    </div>
+  </div>
+  <p class="small">Model i thjeshtuar.</p>
+  <p id="air-message" class="message" role="status"></p>
+
+  <div class="wrap downforce-text">
+    <p>Është ajri që e shtyp makinën poshtë, drejt pistës. Krahu i një makine F1 punon si krahu i aeroplanit i kthyer përmbys: në vend që ta ngrejë, e shtyp poshtë. Kjo u jep gomave më shumë kapje dhe makina mund t'i marrë kthesat më shpejt.</p>
+    <p>Pjerreni krahun në modelin sipër për ta shtuar atë. Rritet edhe rezistenca e ajrit, e cila e ngadalëson makinën në vijat e drejta. Nëse e pjerrni tepër, ajri nuk mund ta ndjekë më anën e poshtme të krahut. Shkëputet, dhe forca shtypëse bie.</p>
+    <p>DRS hap një flap për ta ulur rezistencën në vijat e drejta. F1 e përdori deri në vitin 2025. Që nga viti 2026 makinat kanë krahë aktivë që ndërrojnë mes një modaliteti për vija të drejta dhe një tjetri për kthesa.</p>
+  </div>
+</section>
+
+<section class="band band-light">
+  <div class="wrap">
+    <div class="two">
+      <h2>Filloi me 2 makina F1 Mercedes</h2>
+      <div>
+        <p>Ka fotografi ku jam fëmijë i vogël duke shikuar F1. Makinat që i doja ishin W07 dhe W11. Lewis Hamilton fitonte vazhdimisht me to, dhe unë nuk e kuptoja si mund të ishte një makinë aq e shpejtë.</p>
+        <p>Kështu fillova të gërmoj në të dhëna, në pjesë dhe në ekipe. Del se një shofer i mirë nuk mjafton për të qenë i shpejtë në kthesa. Balanca dhe rregullimi i makinës duhet të punojnë bashkë me të. Vazhdoja të pyesja pse, dhe përgjigjja gjithmonë kthehej te ajri.</p>
+        <p>I doja edhe aeroplanët dhe raketat. Kur e zbulova aerodinamikën, doli që të gjitha ishin e njëjta gjë.</p>
+      </div>
+    </div>
+    <div class="car-photos">
+      <figure>
+        <a class="photo-link" href="../images/photos/w07.webp" data-gallery="mercedes" data-size="1600x571"><img src="../images/photos/w07-small.webp" srcset="../images/photos/w07-small.webp 800w, ../images/photos/w07.webp 1600w" sizes="(min-width: 1200px) 562px, (min-width: 861px) calc(50vw - 38px), calc(100vw - 48px)" width="800" height="286" alt="Pamje anësore e Mercedes W07 në ngjyrë argjendi, të zezë dhe bruz, duke kaluar pranë një muri të bardhë në pistë" loading="lazy"></a>
+        <figcaption>W07 gjatë testimit në Barcelonë, 2016</figcaption>
+      </figure>
+      <figure>
+        <a class="photo-link" href="../images/photos/w11.webp" data-gallery="mercedes" data-size="1600x571"><img src="../images/photos/w11-small.webp" srcset="../images/photos/w11-small.webp 800w, ../images/photos/w11.webp 1600w" sizes="(min-width: 1200px) 562px, (min-width: 861px) calc(50vw - 38px), calc(100vw - 48px)" width="800" height="286" alt="Mercedes W11 në ngjyrë argjendi dhe të zezë me numrin 44, me shpejtësi në pistë, me një rrip bari dhe zhavorri pas saj" loading="lazy"></a>
+        <figcaption>W11 gjatë testimit në Barcelonë, 2020</figcaption>
+      </figure>
+    </div>
+    <p class="photo-credit">Fotografitë: <a href="https://commons.wikimedia.org/wiki/File:Hamilton_Testing_Barcelona_2016.jpg" target="_blank" rel="noopener noreferrer" aria-label="Michael Potts, fotografia e W07 në Wikimedia Commons (hapet në skedë të re)">Michael Potts</a> (<a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer" aria-label="Licenca CC BY-SA 2.0 (hapet në skedë të re)">CC BY-SA 2.0</a>) dhe <a href="https://commons.wikimedia.org/wiki/File:Lewis_Hamilton-Mercedes_W11_%284%29.jpg" target="_blank" rel="noopener noreferrer" aria-label="Alberto-g-rovi, fotografia e W11 në Wikimedia Commons (hapet në skedë të re)">Alberto-g-rovi</a> (<a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener noreferrer" aria-label="Licenca CC BY 3.0 (hapet në skedë të re)">CC BY 3.0</a>), përmes Wikimedia Commons, të prera dhe të ndryshuara në madhësi.</p>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <h2>Box, box. Kutia ime postare është e hapur.</h2>
+  <p>Keni një pyetje, një ide për projekt apo një praktikë? Ma dërgoni.</p>
+  <div class="links">
+    <a href="mailto:diar.kelmendi@kosova.maarifschools.org">diar.kelmendi<wbr>@kosova.maarifschools.org</a>
+    <a href="https://github.com/diar-kelmendi" target="_blank" rel="noopener noreferrer" aria-label="github.com/diar-kelmendi (hapet në skedë të re)">github.com/diar-kelmendi</a>
+  </div>
+  <p class="small-print">© 2026 Diar Kelmendi. Pa cookies, pa gjurmim.</p>
+</footer>
+</body>
+</html>

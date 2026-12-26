@@ -1,0 +1,13 @@
+photos-in/
+PROMPT.md
+
+# Local Netlify folder
+.netlify
+
+# Not on GitHub: references, photos and CVs
+design-ref/
+translation-ref/
+public/images/photos/
+public/images/profile.webp
+public/images/share-car.png
+public/files/

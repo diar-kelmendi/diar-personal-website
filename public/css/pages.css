@@ -1,0 +1,162 @@
+/* Every page but Home: the same look, with a black top and headings that slide in. */
+
+.dark-top {
+  --edge: max(24px, calc((100% - 1152px) / 2)); /* lines up with .wrap and the header */
+  --head: 76px; /* how tall the header is */
+  position: relative;
+  /* Black behind the header while the page wipes in. */
+  background: linear-gradient(var(--black), var(--black)) 0 0 / 100% var(--head) no-repeat var(--pale-blue);
+}
+
+.dark-top.graph-paper {
+  background:
+    linear-gradient(var(--black), var(--black)) 0 0 / 100% var(--head) no-repeat,
+    linear-gradient(var(--gray) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, var(--gray) 1px, var(--pale-blue) 1px) 0 0 / 32px 32px;
+}
+
+/* Header and menu in light colors, on the black top. */
+
+.dark-top .site-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 1;
+  color: var(--pale-blue);
+}
+
+.dark-top .menu {
+  border-radius: 30px;
+  background: var(--black);
+}
+
+.dark-top .menu a[aria-current="page"] {
+  background: var(--pale-blue);
+  color: var(--black);
+}
+
+.dark-top .menu a:focus-visible {
+  outline-color: var(--beige);
+  outline-offset: -4px;
+}
+
+.dark-top .skip-link {
+  z-index: 2;
+  background: var(--pale-blue);
+  color: var(--black);
+}
+
+/* The black top: about half the screen, with the heading at the bottom of it. */
+
+.page-top {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 55vh;
+  min-height: 55svh;
+  padding: clamp(104px, 13vh, 140px) var(--edge) clamp(36px, 7vh, 72px);
+  background: var(--black);
+  color: var(--pale-blue);
+}
+
+.page-top p {
+  max-width: 34em;
+  margin: 18px 0 0;
+  font-size: 19px;
+}
+
+.page-top .links { margin-top: 24px; }
+
+/* Headings, as on Home */
+
+.dark-top main h1,
+.dark-top main h2 {
+  font-weight: 800;
+  font-stretch: 125%;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+}
+
+.dark-top main h2:not(.subtitle, .huge) { font-size: clamp(30px, 4.6vw, 60px); }
+
+/* The extra large one, sized so the wider letters still fit their column. */
+.dark-top main h2.huge { font-size: clamp(40px, 6.4vw, 88px); }
+
+/* The labels in the to-do list stay small. */
+.dark-top .todo h2 {
+  font-size: clamp(19px, 1.8vw, 22px);
+  font-stretch: 115%;
+}
+
+/* The larger heading needs a wider column. */
+.dark-top .two > h2:first-child { flex-basis: 420px; }
+
+.dark-top main .page-top h1 {
+  margin: 0;
+  font-size: clamp(31px, 7.4vw, 112px);
+  text-wrap: wrap;
+}
+
+.page-top h1 > span {
+  display: block;
+  margin-bottom: -0.14em;
+  padding-bottom: 0.2em;
+  overflow: hidden;
+}
+
+.page-top h1 b {
+  display: block;
+  font-weight: inherit;
+  animation: line-up 0.9s 0.25s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.page-top h1 span:nth-child(2) b { animation-delay: 0.37s; }
+
+@keyframes line-up {
+  from { transform: translateY(125%); }
+}
+
+/* Spacing where the top meets the page */
+
+.page-top + .band { margin-top: 0; }
+.dark-top .todo { padding-top: 56px; }
+.dark-top .contact { padding-top: 56px; }
+
+/* Page not found: the black top fills the room above the footer. */
+.dark-top.full-height main {
+  display: flex;
+  flex-direction: column;
+}
+
+.dark-top.full-height .page-top { flex: 1; }
+
+/* The menu is on its own line below the name. */
+@media (max-width: 960px) {
+  .dark-top { --head: 128px; }
+  .page-top { padding-top: 160px; }
+}
+
+@media (max-width: 650px) {
+  .dark-top { --head: 172px; }
+  .page-top { padding-top: 196px; }
+}
+
+@media (max-width: 460px) {
+  .dark-top .two > h2:first-child { flex-basis: 100%; }
+}
+
+@media print {
+  .page-top { min-height: 0; }
+  .page-top h1 b { animation: none; }
+
+  /* Black on white on paper, whether or not backgrounds are printed. */
+  .dark-top,
+  .dark-top .menu,
+  .page-top {
+    background: none !important;
+  }
+
+  .dark-top .site-header *,
+  .page-top * {
+    color: var(--black) !important;
+  }
+}

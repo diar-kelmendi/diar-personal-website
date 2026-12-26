@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Diar Kelmendi</title>
+<meta name="description" content="A 3D-printed wind tunnel for model cars, the Stintwise F1 strategy dashboard, websites, and the rockets and RC plane planned next.">
+<meta name="theme-color" content="#000000">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Diar Kelmendi">
+<meta property="og:title" content="Projects | Diar Kelmendi">
+<meta property="og:description" content="A 3D-printed wind tunnel for model cars, the Stintwise F1 strategy dashboard, websites, and the rockets and RC plane planned next.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://diarkelmendi.netlify.app/projects.html">
+<link rel="alternate" hreflang="en" href="https://diarkelmendi.netlify.app/projects.html">
+<link rel="alternate" hreflang="sq" href="https://diarkelmendi.netlify.app/sq/projects.html">
+<meta property="og:url" content="https://diarkelmendi.netlify.app/projects.html">
+<meta property="og:image" content="https://diarkelmendi.netlify.app/images/share-car.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A line drawing of a Formula 1 car in moving air, under the words: Aspiring F1 and rocket aerodynamicist and data engineer.">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/pages.css">
+<script src="js/wing.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/photos.js" defer></script>
+<script src="js/reveal.js" defer></script>
+</head>
+<body class="dark-top">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <a class="site-name" href="index.html"><img src="images/profile.webp" width="160" height="160" alt="">Diar Kelmendi</a>
+  <nav class="menu" aria-label="Pages">
+    <a href="index.html">Home</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="results.html">Results</a>
+    <a href="projects.html" aria-current="page">Projects</a>
+    <a href="goals.html">Goals</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a class="lang-switch" href="sq/projects.html" lang="sq" hreflang="sq">Shqip</a>
+</header>
+
+<main id="main" class="page" tabindex="-1">
+<div class="page-top">
+  <h1>
+    <span><b>Wind</b></span>
+    <span><b>tunnel</b></span>
+  </h1>
+  <p>It began as somebody else's design: small, flat, with an 80 mm fan. I reworked it to test model cars. It's still being printed, so there are no results yet.</p>
+</div>
+
+<section class="band band-teal">
+  <div class="wrap">
+    <div class="tunnel">
+      <div class="tunnel-drawing">
+        <svg viewBox="0 0 1200 250" aria-hidden="true">
+          <path class="duct" d="M10 20 H240 C330 20 350 78 440 78 H720 L1040 40 H1190 V210 H1040 L720 172 H440 C350 172 330 230 240 230 H10 Z"></path>
+          <path class="mesh" d="M120 20V230M136 20V230M152 20V230M168 20V230M184 20V230M120 50H184M120 80H184M120 110H184M120 140H184M120 170H184M120 200H184"></path>
+          <!-- The three mist pipes. -->
+          <path fill="#c9ad93" d="M10 85H340V95H10ZM10 120H340V130H10ZM10 155H340V165H10Z"></path>
+          <!-- The same car as on the Home page. -->
+          <g transform="translate(448.2 100.9) scale(0.27)">
+            <image href="images/car-body.webp" x="40" y="59" width="896" height="186"></image>
+            <image href="images/car-wheel.webp" x="203" y="145.5" width="118" height="118"></image>
+            <image href="images/car-wheel.webp" x="775" y="145.5" width="118" height="118"></image>
+          </g>
+          <path class="metal" d="M1096 38H1108V212H1096ZM1100 113H1136V137H1100Z"></path>
+        </svg>
+        <canvas id="tunnel-air" aria-hidden="true"></canvas>
+      </div>
+      <div class="slider">
+        <div class="control-head"><label for="fan">Fan speed</label><span id="fan-text">40%</span></div>
+        <input id="fan" type="range" min="0" max="100" step="5" value="40" aria-valuetext="40%" autocomplete="off">
+      </div>
+    </div>
+    <ol class="parts">
+      <li>
+        <h2 class="subtitle">Longer mist manifold</h2>
+        <p>So the mist lines should be straighter when they reach the car.</p>
+      </li>
+      <li>
+        <h2 class="subtitle">Hexagons and mesh</h2>
+        <p>A honeycomb and a fine mesh to straighten the air.</p>
+      </li>
+      <li>
+        <h2 class="subtitle">Contraction angle</h2>
+        <p>Chosen so the air speeds up and should stay attached to the walls.</p>
+      </li>
+      <li>
+        <h2 class="subtitle">Test chamber</h2>
+        <p>Sized for 1:43 model cars, and up to 1:32.</p>
+      </li>
+      <li>
+        <h2 class="subtitle">Bigger fan</h2>
+        <p>120 mm in place of 80 mm, with the tunnel made bigger to match.</p>
+      </li>
+    </ol>
+    <div class="renders">
+      <figure>
+        <a class="photo-link" href="images/tunnel-assembled.webp" data-gallery="renders"><img class="render" src="images/tunnel-assembled.webp" width="1600" height="900" alt="3D render of the assembled wind tunnel, with the mist maker at the inlet, a honeycomb, a narrowing section, a test chamber and a widening outlet" loading="lazy"></a>
+        <figcaption>My 1.5x version, assembled (3D render)</figcaption>
+      </figure>
+      <figure>
+        <a class="photo-link" href="images/tunnel-files.webp" data-gallery="renders"><img class="render" src="images/tunnel-files.webp" width="1600" height="900" alt="3D render of the wind tunnel parts laid out separately: mist maker and nozzles, honeycombs, mesh frames, tunnel sections and base pieces" loading="lazy"></a>
+        <figcaption>All the printed parts of it, with the mist maker (3D render)</figcaption>
+      </figure>
+    </div>
+    <div class="two controller">
+      <h2>The fan controller already works</h2>
+      <div>
+        <p>An Arduino Uno sets the fan speed, and I control it from an app on my PC that graphs and records the RPM.</p>
+        <p>I want to run it slowly on purpose. Slower air means a lower Reynolds number, and that makes smooth, laminar flow easier to get.</p>
+        <p><strong>What's next:</strong> finish printing, assemble it, then add mist so I can see the air move.</p>
+        <div class="photo-pair">
+          <div class="carousel carousel-upright" role="group" aria-label="Photos of the wind tunnel parts">
+            <ul class="slides">
+              <li>
+                <figure>
+                  <a class="photo-link" href="images/photos/tunnel-printed-parts.webp" data-gallery="tunnel" data-size="1200x1600"><img src="images/photos/tunnel-printed-parts-small.webp" width="600" height="800" alt="Two black 3D-printed tunnel sections and a rectangular frame lying on a white table" loading="lazy"></a>
+                  <figcaption>Printed parts of the wind tunnel</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <a class="photo-link" href="images/photos/tunnel-model-car.webp" data-gallery="tunnel" data-size="1200x1600"><img src="images/photos/tunnel-model-car-small.webp" width="600" height="800" alt="A small model Formula 1 car standing inside an open black 3D-printed tunnel section on a white table" loading="lazy"></a>
+                  <figcaption>A model F1 car inside a printed section</figcaption>
+                </figure>
+              </li>
+            </ul>
+          </div>
+          <div class="carousel carousel-upright" role="group" aria-label="Photos of the fan controller">
+            <ul class="slides">
+              <li>
+                <figure>
+                  <a class="photo-link" href="images/photos/fan-running.webp" data-gallery="controller" data-size="464x800"><img src="images/photos/fan-running-small.webp" width="464" height="800" alt="A laptop showing the RPM app, behind an Arduino and a green electronics board joined by coloured wires, with red lights on" loading="lazy"></a>
+                  <figcaption>The controller running with my app</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <a class="photo-link" href="images/photos/fan-app.webp" data-gallery="controller" data-size="464x620"><img src="images/photos/fan-app-small.webp" width="464" height="620" alt="A laptop screen with an app window that says 3060 RPM above a rising graph, over a Formula 1 car wallpaper" loading="lazy"></a>
+                  <figcaption>My app showing 3060 RPM</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <a class="photo-link" href="images/photos/fan-arduino.webp" data-gallery="controller" data-size="464x620"><img src="images/photos/fan-arduino-small.webp" width="464" height="620" alt="A hand pushing a black wire into an Arduino Uno, which has a USB cable plugged in and a small display below it" loading="lazy"></a>
+                  <figcaption>Plugging wires into the Arduino Uno</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <a class="photo-link" href="images/photos/fan-connector.webp" data-gallery="controller" data-size="900x1125"><img src="images/photos/fan-connector-small.webp" width="640" height="800" alt="Fingers holding a black 4-pin plug with black, yellow, blue and green wires, in front of the lit Arduino" loading="lazy"></a>
+                  <figcaption>The fan's 4-pin plug with its wires</figcaption>
+                </figure>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <a class="photo-link phone-version" href="images/stintwise.webp" data-gallery="screenshots" data-caption="Stintwise">
+    <picture>
+      <source media="(max-width: 650px)" srcset="images/stintwise-phone.webp" width="563" height="1218">
+      <img class="screenshot screenshot-wide" src="images/stintwise.webp" width="1280" height="720" alt="Stintwise with the timing table and a track map of the cars at Yas Marina" loading="lazy">
+    </picture>
+  </a>
+  <div class="two">
+    <h2>Stintwise</h2>
+    <div>
+      <p>A dashboard I run on my own computer. It replays races, estimates tyre wear, simulates when to pit and has an AI race engineer.</p>
+      <p>I check it against 44 past races, and a change to the simulator only stays if it passes. My "box now" call failed its test, so I took it out.</p>
+      <p>Built with Node, Express and plain JavaScript. Data from OpenF1. Unofficial, and not connected to Formula 1.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap grid small-projects">
+  <section>
+    <figure>
+      <a class="photo-link" href="images/fittrack.webp" data-gallery="screenshots" data-caption="FitTrack"><img class="screenshot" src="images/fittrack.webp" width="1600" height="1200" alt="FitTrack home page on a monitor and a phone, with the heading Train smarter" loading="lazy"></a>
+    </figure>
+    <h2 class="subtitle">FitTrack</h2>
+    <p>A fitness web app with accounts, an admin side and an AI trainer. PHP and MySQL.</p>
+    <a href="https://github.com/diar-kelmendi/fit-track" target="_blank" rel="noopener noreferrer" aria-label="FitTrack on GitHub (opens in a new tab)">FitTrack on GitHub</a>
+  </section>
+  <section>
+    <figure>
+      <a class="photo-link" href="images/shopzone.webp" data-gallery="screenshots" data-caption="ShopZone"><img class="screenshot" src="images/shopzone.webp" width="1600" height="1200" alt="ShopZone home page on a monitor and a phone, with a school project notice and a banner for gaming laptops" loading="lazy"></a>
+    </figure>
+    <h2 class="subtitle">ShopZone</h2>
+    <p>An online shop made as a school project, with demo payments only.</p>
+    <a href="https://github.com/diar-kelmendi/shopzone" target="_blank" rel="noopener noreferrer" aria-label="ShopZone on GitHub (opens in a new tab)">ShopZone on GitHub</a>
+  </section>
+  <section>
+    <figure>
+      <a class="photo-link" href="images/f1-site.webp" data-gallery="screenshots" data-caption="My first F1 site, an unofficial fan project"><img class="screenshot" src="images/f1-site.webp" width="1600" height="1200" alt="My first F1 site on a monitor and a phone, with the Formula One heading and counts of races, teams and drivers" loading="lazy"></a>
+      <figcaption>Unofficial fan project</figcaption>
+    </figure>
+    <h2 class="subtitle">My first F1 site</h2>
+    <p>Drivers, teams, schedule, standings and regulations.</p>
+    <a href="https://github.com/diar-kelmendi/f1info" target="_blank" rel="noopener noreferrer" aria-label="My first F1 site on GitHub (opens in a new tab)">My first F1 site on GitHub</a>
+  </section>
+</div>
+
+<section class="wrap two">
+  <h2>Up first: an F1 simulator</h2>
+  <p>I want to put my wing into a track simulator and build car setups with it. Then I want to learn how each driver drives and make a setup just for them.</p>
+</section>
+
+<section class="band band-light">
+  <div class="wrap">
+    <h2>Next, 2027 to 2028</h2>
+    <ol class="timeline">
+      <li>
+        <h3>A rocket</h3>
+        <p>The first one: get it to fly.</p>
+      </li>
+      <li>
+        <h3>A controlled rocket</h3>
+        <p>Then one I can control in flight.</p>
+      </li>
+      <li>
+        <h3>An RC plane</h3>
+        <p>Designed from scratch.</p>
+      </li>
+      <li>
+        <h3>A STEM Racing team</h3>
+        <p>I'd like to put a group together for the F1-backed competition.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <h2>Box, box. My inbox is open.</h2>
+  <p>Got a question, a project idea or an internship? Send it over.</p>
+  <div class="links">
+    <a href="mailto:diar.kelmendi@kosova.maarifschools.org">diar.kelmendi<wbr>@kosova.maarifschools.org</a>
+    <a href="https://github.com/diar-kelmendi" target="_blank" rel="noopener noreferrer" aria-label="github.com/diar-kelmendi (opens in a new tab)">github.com/diar-kelmendi</a>
+  </div>
+  <p class="small-print">© 2026 Diar Kelmendi. No cookies, no tracking.</p>
+</footer>
+</body>
+</html>
